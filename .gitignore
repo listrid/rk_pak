@@ -1,0 +1,9 @@
+/build/
+/.vs/
+*.vcxproj.user
+*.suo
+*.tss
+*.opensdf
+*.sdf
+*.bin
+
